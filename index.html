@@ -1,0 +1,603 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Podcast Material Podcast</title>
+<link rel="icon" type="image/jpeg" href="cover.jpg">
+<meta name="description" content="Join Heathrow and Ethan — best friends for over 20 years — for authentic conversations filled with laughs, insights, and unexpected aha moments. New episodes twice a month.">
+<meta property="og:title" content="Podcast Material Podcast">
+<meta property="og:description" content="Two best friends. Twenty years of stories. Authentic conversations filled with laughs, insights, and aha moments.">
+<meta property="og:image" content="https://podcastmaterialpodcast.com/cover.jpg">
+<meta property="og:url" content="https://podcastmaterialpodcast.com">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Podcast Material Podcast">
+<meta name="twitter:description" content="Two best friends. Twenty years of stories. Comedy podcast with laughs, insights, and aha moments.">
+<meta name="twitter:image" content="https://podcastmaterialpodcast.com/cover.jpg">
+<meta name="keywords" content="podcast material, comedy podcast, Heathrow, Ethan, best friends podcast, funny conversations, podcast material podcast">
+<link rel="canonical" href="https://podcastmaterialpodcast.com">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "PodcastSeries",
+  "name": "Podcast Material Podcast",
+  "description": "Join Heathrow and Ethan — best friends for over 20 years — as they dive into authentic conversations filled with laughs, insights, and unexpected aha moments.",
+  "url": "https://podcastmaterialpodcast.com",
+  "image": "https://podcastmaterialpodcast.com/cover.jpg",
+  "author": [
+    {"@type": "Person", "name": "Heathrow"},
+    {"@type": "Person", "name": "Ethan"}
+  ],
+  "genre": "Comedy",
+  "inLanguage": "en-US",
+  "webFeed": "https://anchor.fm/s/1013365c4/podcast/rss"
+}
+</script>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+  body {
+    font-family: 'Space Grotesk', sans-serif;
+    background: #fafafa;
+    color: #1a1a1a;
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  /* Nav */
+  nav {
+    position: fixed; top: 0; width: 100%;
+    padding: 1.2rem 2rem;
+    display: flex; justify-content: space-between; align-items: center;
+    z-index: 100;
+    background: rgba(250,250,250,0.92);
+    backdrop-filter: blur(20px);
+    border-bottom: 1px solid rgba(0,0,0,0.06);
+  }
+  nav .logo { font-weight: 700; font-size: 1.1rem; letter-spacing: -0.02em; }
+  nav .links { display: flex; gap: 1.2rem; align-items: center; }
+  nav .links a {
+    text-decoration: none; color: #666; font-size: 0.9rem; font-weight: 500;
+    transition: color 0.2s;
+  }
+  nav .links a:hover { color: #1a1a1a; }
+  nav .social-icons { display: flex; gap: 0.8rem; align-items: center; margin-left: 0.5rem; padding-left: 1rem; border-left: 1px solid #ddd; }
+  nav .social-icons a {
+    display: flex; align-items: center; justify-content: center;
+    width: 32px; height: 32px; border-radius: 8px;
+    transition: all 0.2s; text-decoration: none;
+  }
+  nav .social-icons a:hover { background: #f0f0f0; transform: scale(1.1); }
+  nav .social-icons svg { width: 18px; height: 18px; }
+
+  /* Hero */
+  .hero {
+    min-height: 100vh;
+    display: grid; grid-template-columns: 1fr 1fr;
+    align-items: center;
+    padding: 8rem 2rem 4rem;
+    max-width: 1000px; margin: 0 auto;
+    gap: 4rem;
+  }
+  .hero-art img {
+    width: 100%; max-width: 380px;
+    border-radius: 20px;
+    box-shadow: 0 20px 60px rgba(0,0,0,0.12);
+  }
+  .hero-text h1 {
+    font-size: clamp(2.2rem, 5vw, 3.2rem);
+    font-weight: 700; letter-spacing: -0.03em;
+    line-height: 1.1; margin-bottom: 1rem;
+  }
+  .hero-text p {
+    font-size: 1.05rem; color: #555; margin-bottom: 1.5rem; max-width: 440px;
+  }
+  .hero-text .new-badge {
+    display: inline-block; background: #e8f5e9; color: #2e7d32;
+    font-size: 0.75rem; font-weight: 700; padding: 0.3rem 0.8rem;
+    border-radius: 50px; margin-bottom: 1rem; text-transform: uppercase;
+    letter-spacing: 0.05em;
+  }
+  .cta-row { display: flex; gap: 0.8rem; flex-wrap: wrap; align-items: center; }
+  .cta-btn {
+    display: inline-flex; align-items: center; gap: 0.5rem;
+    padding: 0.75rem 1.5rem; border-radius: 50px;
+    font-family: inherit; font-weight: 600; font-size: 0.9rem;
+    text-decoration: none; transition: all 0.2s; border: none; cursor: pointer;
+  }
+  .cta-spotify { background: #1DB954; color: #fff; }
+  .cta-spotify:hover { background: #1aa34a; transform: translateY(-1px); }
+  .cta-spotify svg { width: 20px; height: 20px; fill: #fff; }
+  .cta-apple { background: #fff; color: #1a1a1a; border: 2px solid #ddd; }
+  .cta-apple:hover { border-color: #1a1a1a; }
+  .cta-apple svg { width: 18px; height: 18px; fill: #1a1a1a; }
+  .available-text { font-size: 0.82rem; color: #999; margin-top: 0.8rem; }
+
+  /* Episodes */
+  .episodes { padding: 4rem 2rem; max-width: 700px; margin: 0 auto; }
+  .episodes h2 {
+    font-size: 1.8rem; font-weight: 700; text-align: center;
+    margin-bottom: 2.5rem;
+  }
+  .season-label {
+    font-size: 0.75rem; font-weight: 700;
+    text-transform: uppercase; letter-spacing: 0.08em;
+    margin: 2.5rem 0 1rem; padding: 0.5rem 1rem;
+    border-radius: 8px;
+  }
+  .season-label.s2 {
+    background: linear-gradient(135deg, #fff3e0, #ffe0b2);
+    color: #e65100;
+    border-left: 4px solid #ff6d00;
+  }
+  .season-label.s1 {
+    background: linear-gradient(135deg, #e8eaf6, #c5cae9);
+    color: #283593;
+    border-left: 4px solid #5c6bc0;
+  }
+
+  /* Season color tones */
+  .s2-ep .play-btn { background: #ff6d00; }
+  .s2-ep .play-btn:hover { background: #e65100; }
+  .s2-ep .ep-num { color: #ff6d00; }
+  .s2-ep .play-btn.playing { background: #e74c3c; }
+  .s2-ep .audio-player .progress-fill { background: #ff6d00; }
+
+  .s1-ep .play-btn { background: #5c6bc0; }
+  .s1-ep .play-btn:hover { background: #3f51b5; }
+  .s1-ep .ep-num { color: #5c6bc0; }
+  .s1-ep .play-btn.playing { background: #e74c3c; }
+  .s1-ep .audio-player .progress-fill { background: #5c6bc0; }
+  .episode {
+    padding: 1rem 0; border-bottom: 1px solid #eee;
+    display: grid;
+    grid-template-columns: 42px 1fr auto;
+    align-items: center; gap: 1rem;
+  }
+  .play-btn {
+    flex-shrink: 0;
+    width: 42px; height: 42px;
+    background: #1DB954; border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+    cursor: pointer; transition: all 0.2s;
+    border: none; outline: none;
+  }
+  .play-btn:hover { background: #1aa34a; transform: scale(1.08); }
+  .play-btn svg { width: 16px; height: 16px; fill: #fff; margin-left: 2px; }
+  .play-btn.playing { background: #e74c3c; }
+  .play-btn.playing svg { margin-left: 0; }
+  .play-btn.loading { opacity: 0.6; pointer-events: none; }
+
+  /* Inline player */
+  .audio-player {
+    display: none;
+    grid-column: 1 / -1;
+    background: #f0f0f0;
+    border-radius: 12px;
+    padding: 0.8rem 1rem;
+    margin-top: 0.5rem;
+    align-items: center;
+    gap: 0.8rem;
+  }
+  .audio-player.active { display: flex; }
+  .audio-player .progress-bar {
+    flex: 1; height: 6px;
+    background: #ddd; border-radius: 3px;
+    cursor: pointer; position: relative;
+  }
+  .audio-player .progress-fill {
+    height: 100%; background: #1DB954;
+    border-radius: 3px; width: 0%;
+    transition: width 0.1s linear;
+  }
+  .audio-player .time {
+    font-size: 0.75rem; color: #888;
+    font-variant-numeric: tabular-nums;
+    white-space: nowrap;
+  }
+  .ep-info { flex: 1; min-width: 0; }
+  .ep-num {
+    font-size: 0.68rem; font-weight: 600; color: #1DB954;
+    text-transform: uppercase; letter-spacing: 0.05em; margin-bottom: 0.1rem;
+  }
+  .ep-title { font-size: 1rem; font-weight: 600; margin-bottom: 0.15rem; }
+  .ep-title a { color: inherit; text-decoration: none; }
+  .ep-title a:hover { color: #1DB954; }
+  .ep-desc {
+    font-size: 0.83rem; color: #777;
+    display: -webkit-box; -webkit-line-clamp: 1; -webkit-box-orient: vertical; overflow: hidden;
+  }
+  .ep-meta { text-align: right; white-space: nowrap; flex-shrink: 0; }
+  .ep-duration { font-size: 0.78rem; color: #aaa; }
+  .ep-date { font-size: 0.7rem; color: #bbb; }
+
+  /* Listen Section */
+  .listen {
+    padding: 5rem 2rem; text-align: center; background: #f0f0f0;
+  }
+  .listen h2 { font-size: 1.8rem; font-weight: 700; margin-bottom: 0.5rem; }
+  .listen .subtitle { color: #888; font-size: 0.95rem; margin-bottom: 2rem; }
+  .platforms {
+    display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap;
+    max-width: 700px; margin: 0 auto;
+  }
+  .platform-link {
+    display: inline-flex; align-items: center; gap: 0.6rem;
+    padding: 0.8rem 1.4rem; background: #fff;
+    border-radius: 14px; text-decoration: none; color: #1a1a1a;
+    font-weight: 600; font-size: 0.9rem;
+    border: 1px solid #ddd;
+    transition: all 0.2s;
+    min-width: 160px; justify-content: center;
+  }
+  .platform-link:hover { border-color: #1a1a1a; transform: translateY(-2px); box-shadow: 0 4px 12px rgba(0,0,0,0.08); }
+  .platform-link svg { width: 22px; height: 22px; flex-shrink: 0; }
+
+  /* Subscribe */
+  .subscribe {
+    padding: 4rem 2rem; text-align: center;
+  }
+  .subscribe-card {
+    max-width: 500px; margin: 0 auto;
+    background: #fff;
+    border: 2px solid #FF6719;
+    border-radius: 20px;
+    padding: 2.5rem;
+  }
+  .subscribe-card h2 { font-size: 1.5rem; font-weight: 700; margin-bottom: 0.5rem; }
+  .subscribe-card p { color: #666; font-size: 0.95rem; margin-bottom: 1.5rem; }
+  .subscribe-btn {
+    display: inline-flex; align-items: center; gap: 0.6rem;
+    padding: 0.85rem 2rem; background: #FF6719; color: #fff;
+    border-radius: 50px; font-family: inherit; font-weight: 700;
+    font-size: 0.95rem; text-decoration: none;
+    transition: all 0.2s;
+  }
+  .subscribe-btn:hover { background: #e55a10; transform: translateY(-2px); box-shadow: 0 6px 20px rgba(255,103,25,0.3); }
+  .subscribe-btn svg { width: 20px; height: 20px; fill: #fff; }
+
+  /* Footer */
+  footer {
+    padding: 3rem 2rem; text-align: center;
+    font-size: 0.85rem; color: #999;
+  }
+  footer .socials { display: flex; gap: 1rem; justify-content: center; margin-bottom: 1.5rem; flex-wrap: wrap; }
+  footer .socials a {
+    display: inline-flex; align-items: center; gap: 0.6rem;
+    padding: 0.8rem 1.4rem; background: #fff;
+    border-radius: 14px; text-decoration: none; color: #1a1a1a;
+    font-weight: 600; font-size: 0.9rem;
+    border: 1px solid #ddd; transition: all 0.2s;
+    min-width: 150px; justify-content: center;
+  }
+  footer .socials a:hover { border-color: #1a1a1a; transform: translateY(-2px); box-shadow: 0 4px 12px rgba(0,0,0,0.08); }
+  footer .socials a svg { width: 22px; height: 22px; flex-shrink: 0; }
+
+  /* Mobile */
+  @media (max-width: 700px) {
+    .hero { grid-template-columns: 1fr; text-align: center; gap: 2rem; padding-top: 6rem; }
+    .hero-art { order: -1; }
+    .hero-art img { max-width: 240px; margin: 0 auto; display: block; }
+    .hero-text p { margin-left: auto; margin-right: auto; }
+    .cta-row { justify-content: center; }
+    .episode { flex-wrap: wrap; }
+    .ep-meta { width: 100%; text-align: left; }
+    .platforms { flex-direction: column; align-items: center; }
+    .platform-link { width: 100%; max-width: 280px; }
+  }
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="logo">Podcast Material</div>
+  <div class="links">
+    <a href="#episodes">Episodes</a>
+    <a href="#listen">Listen</a>
+    <div class="social-icons">
+      <a href="https://www.tiktok.com/@podcast.material.podcast" target="_blank" aria-label="TikTok"><svg viewBox="0 0 24 24" fill="#1a1a1a"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-2.88 2.5 2.89 2.89 0 0 1-2.89-2.89 2.89 2.89 0 0 1 2.89-2.89c.28 0 .54.04.79.1v-3.5a6.37 6.37 0 0 0-.79-.05A6.34 6.34 0 0 0 3.15 15.2a6.34 6.34 0 0 0 6.34 6.34 6.34 6.34 0 0 0 6.34-6.34V8.71a8.21 8.21 0 0 0 4.76 1.52V6.69h-1z"/></svg></a>
+      <a href="https://www.instagram.com/podcast_material_podcast/" target="_blank" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="url(#ig-grad-nav)"><defs><linearGradient id="ig-grad-nav" x1="0" y1="1" x2="1" y2="0"><stop offset="0%" stop-color="#feda75"/><stop offset="25%" stop-color="#fa7e1e"/><stop offset="50%" stop-color="#d62976"/><stop offset="75%" stop-color="#962fbf"/><stop offset="100%" stop-color="#4f5bd5"/></linearGradient></defs><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 1 0 0 12.324 6.162 6.162 0 0 0 0-12.324zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.406-11.845a1.44 1.44 0 1 0 0 2.881 1.44 1.44 0 0 0 0-2.881z"/></svg></a>
+      <a href="https://www.youtube.com/@Podcast_Material_Podcast" target="_blank" aria-label="YouTube"><svg viewBox="0 0 24 24" fill="#FF0000"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg></a>
+    </div>
+  </div>
+</nav>
+
+<section class="hero">
+  <div class="hero-text">
+    <div class="new-badge">🎉 Season 2 is here</div>
+    <h1>Podcast Material Podcast</h1>
+    <p>Two best friends. Twenty years of stories. Authentic conversations filled with laughs, insights, and those unexpected "aha" moments.</p>
+    <div class="cta-row">
+      <a href="https://open.spotify.com/show/64ySdMO3oOhUVsyc7LJHGH" class="cta-btn cta-spotify">
+        <svg viewBox="0 0 24 24"><path d="M12 0C5.4 0 0 5.4 0 12s5.4 12 12 12 12-5.4 12-12S18.66 0 12 0zm5.521 17.34c-.24.359-.66.48-1.021.24-2.82-1.74-6.36-2.101-10.561-1.141-.418.122-.779-.179-.899-.539-.12-.421.18-.78.54-.9 4.56-1.021 8.52-.6 11.64 1.32.42.18.479.659.301 1.02zm1.44-3.3c-.301.42-.841.6-1.262.3-3.239-1.98-8.159-2.58-11.939-1.38-.479.12-1.02-.12-1.14-.6-.12-.48.12-1.021.6-1.141C9.6 9.9 15 10.561 18.72 12.84c.361.181.54.78.241 1.2zm.12-3.36C15.24 8.4 8.82 8.16 5.16 9.301c-.6.179-1.2-.181-1.38-.721-.18-.601.18-1.2.72-1.381 4.26-1.26 11.28-1.02 15.721 1.621.539.3.719 1.02.419 1.56-.299.421-1.02.599-1.559.3z"/></svg>
+        Listen on Spotify
+      </a>
+      <a href="https://podcasts.apple.com/us/podcast/podcast-material/id1798140585" class="cta-btn cta-apple">
+        <svg viewBox="0 0 24 24"><path d="M18.9 10.2c-.1-2.1 1.7-3.1 1.8-3.2-1-1.4-2.5-1.6-3-1.7-1.3-.1-2.5.8-3.1.8-.7 0-1.7-.7-2.8-.7-1.4 0-2.8.8-3.5 2.1-1.5 2.6-.4 6.5 1.1 8.6.7 1 1.6 2.2 2.7 2.1 1.1 0 1.5-.7 2.8-.7 1.3 0 1.7.7 2.8.7 1.2 0 2-1 2.7-2.1.8-1.2 1.2-2.4 1.2-2.4 0 0-2.3-.9-2.3-3.5h-.4zm-2.2-6.4c.6-.7 1-1.7.9-2.8-.9 0-1.9.6-2.5 1.3-.6.6-1 1.6-.9 2.6.9.1 1.9-.5 2.5-1.1z"/></svg>
+        Apple Podcasts
+      </a>
+    </div>
+    <p class="available-text">Available on all podcast platforms</p>
+  </div>
+  <div class="hero-art">
+    <img src="cover.jpg" alt="Podcast Material cover art">
+  </div>
+</section>
+
+<section class="episodes" id="episodes">
+  <h2>All Episodes</h2>
+
+  <div class="season-label s2">Season 2</div>
+
+  <div class="episode s1-ep" data-src="https://anchor.fm/s/1013365c4/podcast/play/116592435/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-2-8%2F419563161-44100-2-190ce910360b8.mp3">
+    <button class="play-btn" aria-label="Play Stars Aligned"><svg class="icon-play" viewBox="0 0 24 24"><polygon points="5,3 19,12 5,21"/></svg><svg class="icon-pause" viewBox="0 0 24 24" style="display:none"><rect x="5" y="3" width="4" height="18"/><rect x="15" y="3" width="4" height="18"/></svg></button>
+    <div class="ep-info">
+      <div class="ep-num">S2 · E1</div>
+      <div class="ep-title">Stars Aligned</div>
+      <div class="ep-desc">Astrology, star charts, and the great pasta vs. rice vs. bread debate.</div>
+    </div>
+    <div class="ep-meta"><div class="ep-duration">51:24</div><div class="ep-date">Mar 8, 2026</div></div>
+    <div class="audio-player"><span class="time current">0:00</span><div class="progress-bar"><div class="progress-fill"></div></div><span class="time total">51:24</span></div>
+  </div>
+
+  <div class="season-label s1">Season 1</div>
+
+  <div class="episode s1-ep" data-src="https://anchor.fm/s/1013365c4/podcast/play/109236913/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-5%2F408693858-44100-2-5f6c1c4d7659a.mp3">
+    <button class="play-btn" aria-label="Play Board Games"><svg class="icon-play" viewBox="0 0 24 24"><polygon points="5,3 19,12 5,21"/></svg><svg class="icon-pause" viewBox="0 0 24 24" style="display:none"><rect x="5" y="3" width="4" height="18"/><rect x="15" y="3" width="4" height="18"/></svg></button>
+    <div class="ep-info"><div class="ep-num">S1 · E16</div><div class="ep-title">Board Games</div><div class="ep-desc">Playing games growing up, Ethan sets things right with cat lovers.</div></div>
+    <div class="ep-meta"><div class="ep-duration">1:15:12</div><div class="ep-date">Oct 5, 2025</div></div>
+    <div class="audio-player"><span class="time current">0:00</span><div class="progress-bar"><div class="progress-fill"></div></div><span class="time total">1:15:12</span></div>
+  </div>
+
+  <div class="episode s1-ep" data-src="https://anchor.fm/s/1013365c4/podcast/play/104787741/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-5-29%2F403000360-44100-2-a299be989c41f.mp3">
+    <button class="play-btn" aria-label="Play End of Life Questions"><svg class="icon-play" viewBox="0 0 24 24"><polygon points="5,3 19,12 5,21"/></svg><svg class="icon-pause" viewBox="0 0 24 24" style="display:none"><rect x="5" y="3" width="4" height="18"/><rect x="15" y="3" width="4" height="18"/></svg></button>
+    <div class="ep-info"><div class="ep-num">S1 · E15</div><div class="ep-title">End of Life Questions</div><div class="ep-desc">Cat chaos, climate dread, anime, musicals, golf swings, and the meaning of death.</div></div>
+    <div class="ep-meta"><div class="ep-duration">54:48</div><div class="ep-date">Jun 29, 2025</div></div>
+    <div class="audio-player"><span class="time current">0:00</span><div class="progress-bar"><div class="progress-fill"></div></div><span class="time total">54:48</span></div>
+  </div>
+
+  <div class="episode s1-ep" data-src="https://anchor.fm/s/1013365c4/podcast/play/103860328/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-5-9%2F401828345-44100-2-49beb1257accd.mp3">
+    <button class="play-btn" aria-label="Play Bidet Boys"><svg class="icon-play" viewBox="0 0 24 24"><polygon points="5,3 19,12 5,21"/></svg><svg class="icon-pause" viewBox="0 0 24 24" style="display:none"><rect x="5" y="3" width="4" height="18"/><rect x="15" y="3" width="4" height="18"/></svg></button>
+    <div class="ep-info"><div class="ep-num">S1 · E14</div><div class="ep-title">Bidet Boys</div><div class="ep-desc">Stuff we love, weird routines, hot takes, and laughing at ourselves.</div></div>
+    <div class="ep-meta"><div class="ep-duration">59:36</div><div class="ep-date">Jun 9, 2025</div></div>
+    <div class="audio-player"><span class="time current">0:00</span><div class="progress-bar"><div class="progress-fill"></div></div><span class="time total">59:36</span></div>
+  </div>
+
+  <div class="episode s1-ep" data-src="https://anchor.fm/s/1013365c4/podcast/play/103172711/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-4-25%2F400962305-44100-2-19fd7946974e6.mp3">
+    <button class="play-btn" aria-label="Play Why is Ethan so Scared?"><svg class="icon-play" viewBox="0 0 24 24"><polygon points="5,3 19,12 5,21"/></svg><svg class="icon-pause" viewBox="0 0 24 24" style="display:none"><rect x="5" y="3" width="4" height="18"/><rect x="15" y="3" width="4" height="18"/></svg></button>
+    <div class="ep-info"><div class="ep-num">S1 · E13</div><div class="ep-title">Why is Ethan so Scared?</div><div class="ep-desc">Fries debate, childhood horror movie scars, and cooking confidence.</div></div>
+    <div class="ep-meta"><div class="ep-duration">1:13:18</div><div class="ep-date">May 25, 2025</div></div>
+    <div class="audio-player"><span class="time current">0:00</span><div class="progress-bar"><div class="progress-fill"></div></div><span class="time total">1:13:18</span></div>
+  </div>
+
+  <div class="episode s1-ep" data-src="https://anchor.fm/s/1013365c4/podcast/play/102498567/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-4-11%2F400035348-44100-2-dc439212fcde6.mp3">
+    <button class="play-btn" aria-label="Play Does Heathrow Know Them?"><svg class="icon-play" viewBox="0 0 24 24"><polygon points="5,3 19,12 5,21"/></svg><svg class="icon-pause" viewBox="0 0 24 24" style="display:none"><rect x="5" y="3" width="4" height="18"/><rect x="15" y="3" width="4" height="18"/></svg></button>
+    <div class="ep-info"><div class="ep-num">S1 · E12</div><div class="ep-title">Does Heathrow Know Them?</div><div class="ep-desc">Pop culture quiz, celebrity mix-ups, and sitcom hot takes.</div></div>
+    <div class="ep-meta"><div class="ep-duration">1:17:31</div><div class="ep-date">May 11, 2025</div></div>
+    <div class="audio-player"><span class="time current">0:00</span><div class="progress-bar"><div class="progress-fill"></div></div><span class="time total">1:17:31</span></div>
+  </div>
+
+  <div class="episode s1-ep" data-src="https://anchor.fm/s/1013365c4/podcast/play/101849015/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-3-27%2F399172105-44100-2-89f49b189494d.mp3">
+    <button class="play-btn" aria-label="Play Big Things"><svg class="icon-play" viewBox="0 0 24 24"><polygon points="5,3 19,12 5,21"/></svg><svg class="icon-pause" viewBox="0 0 24 24" style="display:none"><rect x="5" y="3" width="4" height="18"/><rect x="15" y="3" width="4" height="18"/></svg></button>
+    <div class="ep-info"><div class="ep-num">S1 · E11</div><div class="ep-title">Big Things</div><div class="ep-desc">The universe, deep ocean, giant pumpkins, superhero powers, and Hercules.</div></div>
+    <div class="ep-meta"><div class="ep-duration">1:06:29</div><div class="ep-date">Apr 27, 2025</div></div>
+    <div class="audio-player"><span class="time current">0:00</span><div class="progress-bar"><div class="progress-fill"></div></div><span class="time total">1:06:29</span></div>
+  </div>
+
+  <div class="episode s1-ep" data-src="https://anchor.fm/s/1013365c4/podcast/play/101530270/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-3-20%2F398703597-44100-2-ea0282836cdb8.mp3">
+    <button class="play-btn" aria-label="Play Little Things"><svg class="icon-play" viewBox="0 0 24 24"><polygon points="5,3 19,12 5,21"/></svg><svg class="icon-pause" viewBox="0 0 24 24" style="display:none"><rect x="5" y="3" width="4" height="18"/><rect x="15" y="3" width="4" height="18"/></svg></button>
+    <div class="ep-info"><div class="ep-num">S1 · E10</div><div class="ep-title">Little Things</div><div class="ep-desc">Hobbies, snacks, sushi, sea creatures, and the joy of simple pleasures.</div></div>
+    <div class="ep-meta"><div class="ep-duration">45:48</div><div class="ep-date">Apr 20, 2025</div></div>
+    <div class="audio-player"><span class="time current">0:00</span><div class="progress-bar"><div class="progress-fill"></div></div><span class="time total">45:48</span></div>
+  </div>
+
+  <div class="episode s1-ep" data-src="https://anchor.fm/s/1013365c4/podcast/play/101229362/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-3-13%2F398322971-44100-2-595e960982839.mp3">
+    <button class="play-btn" aria-label="Play Birthdays"><svg class="icon-play" viewBox="0 0 24 24"><polygon points="5,3 19,12 5,21"/></svg><svg class="icon-pause" viewBox="0 0 24 24" style="display:none"><rect x="5" y="3" width="4" height="18"/><rect x="15" y="3" width="4" height="18"/></svg></button>
+    <div class="ep-info"><div class="ep-num">S1 · E9</div><div class="ep-title">Birthdays</div><div class="ep-desc">Childhood memories, AIM, MySpace, 50 Cent, DMX, and Disney villains.</div></div>
+    <div class="ep-meta"><div class="ep-duration">1:10:57</div><div class="ep-date">Apr 13, 2025</div></div>
+    <div class="audio-player"><span class="time current">0:00</span><div class="progress-bar"><div class="progress-fill"></div></div><span class="time total">1:10:57</span></div>
+  </div>
+
+  <div class="episode s1-ep" data-src="https://anchor.fm/s/1013365c4/podcast/play/100911190/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-3-6%2F397913975-44100-2-30cdc16927682.mp3">
+    <button class="play-btn" aria-label="Play Pet Peeves"><svg class="icon-play" viewBox="0 0 24 24"><polygon points="5,3 19,12 5,21"/></svg><svg class="icon-pause" viewBox="0 0 24 24" style="display:none"><rect x="5" y="3" width="4" height="18"/><rect x="15" y="3" width="4" height="18"/></svg></button>
+    <div class="ep-info"><div class="ep-num">S1 · E8</div><div class="ep-title">Pet Peeves</div><div class="ep-desc">Loud chewing, driving etiquette, and relatable frustrations.</div></div>
+    <div class="ep-meta"><div class="ep-duration">52:49</div><div class="ep-date">Apr 6, 2025</div></div>
+    <div class="audio-player"><span class="time current">0:00</span><div class="progress-bar"><div class="progress-fill"></div></div><span class="time total">52:49</span></div>
+  </div>
+
+  <div class="episode s1-ep" data-src="https://anchor.fm/s/1013365c4/podcast/play/100584287/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-2-30%2F397499200-44100-2-5953fa280d558.mp3">
+    <button class="play-btn" aria-label="Play Ethan's Aversion to Tech"><svg class="icon-play" viewBox="0 0 24 24"><polygon points="5,3 19,12 5,21"/></svg><svg class="icon-pause" viewBox="0 0 24 24" style="display:none"><rect x="5" y="3" width="4" height="18"/><rect x="15" y="3" width="4" height="18"/></svg></button>
+    <div class="ep-info"><div class="ep-num">S1 · E7</div><div class="ep-title">Ethan's Aversion to Tech</div><div class="ep-desc">Tech quiz, nostalgic gaming, fermentation vs. pickling.</div></div>
+    <div class="ep-meta"><div class="ep-duration">56:31</div><div class="ep-date">Mar 30, 2025</div></div>
+    <div class="audio-player"><span class="time current">0:00</span><div class="progress-bar"><div class="progress-fill"></div></div><span class="time total">56:31</span></div>
+  </div>
+
+  <div class="episode s1-ep" data-src="https://anchor.fm/s/1013365c4/podcast/play/100257693/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-2-23%2F397084768-44100-2-9efb6b8205d15.mp3">
+    <button class="play-btn" aria-label="Play Dream Jobs"><svg class="icon-play" viewBox="0 0 24 24"><polygon points="5,3 19,12 5,21"/></svg><svg class="icon-pause" viewBox="0 0 24 24" style="display:none"><rect x="5" y="3" width="4" height="18"/><rect x="15" y="3" width="4" height="18"/></svg></button>
+    <div class="ep-info"><div class="ep-num">S1 · E6</div><div class="ep-title">Dream Jobs</div><div class="ep-desc">Career dreams, sandwiches, TikTok live, socks vs. pants order.</div></div>
+    <div class="ep-meta"><div class="ep-duration">1:03:20</div><div class="ep-date">Mar 23, 2025</div></div>
+    <div class="audio-player"><span class="time current">0:00</span><div class="progress-bar"><div class="progress-fill"></div></div><span class="time total">1:03:20</span></div>
+  </div>
+
+  <div class="episode s1-ep" data-src="https://anchor.fm/s/1013365c4/podcast/play/99934277/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-2-16%2F396674209-44100-2-beb506743b153.mp3">
+    <button class="play-btn" aria-label="Play The Berry Episode"><svg class="icon-play" viewBox="0 0 24 24"><polygon points="5,3 19,12 5,21"/></svg><svg class="icon-pause" viewBox="0 0 24 24" style="display:none"><rect x="5" y="3" width="4" height="18"/><rect x="15" y="3" width="4" height="18"/></svg></button>
+    <div class="ep-info"><div class="ep-num">S1 · E5</div><div class="ep-title">The Berry Episode</div><div class="ep-desc">Berry aversion, PNW culture, Yiddish terms, and cherishing grandparents.</div></div>
+    <div class="ep-meta"><div class="ep-duration">1:03:10</div><div class="ep-date">Mar 16, 2025</div></div>
+    <div class="audio-player"><span class="time current">0:00</span><div class="progress-bar"><div class="progress-fill"></div></div><span class="time total">1:03:10</span></div>
+  </div>
+
+  <div class="episode s1-ep" data-src="https://anchor.fm/s/1013365c4/podcast/play/99589896/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-2-9%2F396243248-44100-2-6eae0544c7b4b.mp3">
+    <button class="play-btn" aria-label="Play Roommates"><svg class="icon-play" viewBox="0 0 24 24"><polygon points="5,3 19,12 5,21"/></svg><svg class="icon-pause" viewBox="0 0 24 24" style="display:none"><rect x="5" y="3" width="4" height="18"/><rect x="15" y="3" width="4" height="18"/></svg></button>
+    <div class="ep-info"><div class="ep-num">S1 · E4</div><div class="ep-title">Roommates</div><div class="ep-desc">Roommate stories, dishwasher wars, and one meal for life.</div></div>
+    <div class="ep-meta"><div class="ep-duration">1:08:33</div><div class="ep-date">Mar 9, 2025</div></div>
+    <div class="audio-player"><span class="time current">0:00</span><div class="progress-bar"><div class="progress-fill"></div></div><span class="time total">1:08:33</span></div>
+  </div>
+
+  <div class="episode s1-ep" data-src="https://anchor.fm/s/1013365c4/podcast/play/99254542/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-2-2%2F395820414-44100-2-990b45589f8bc.mp3">
+    <button class="play-btn" aria-label="Play A Podcast About Nothing"><svg class="icon-play" viewBox="0 0 24 24"><polygon points="5,3 19,12 5,21"/></svg><svg class="icon-pause" viewBox="0 0 24 24" style="display:none"><rect x="5" y="3" width="4" height="18"/><rect x="15" y="3" width="4" height="18"/></svg></button>
+    <div class="ep-info"><div class="ep-num">S1 · E3</div><div class="ep-title">A Podcast About Nothing</div><div class="ep-desc">Old friends, aging, gaming, content creation, and trivia.</div></div>
+    <div class="ep-meta"><div class="ep-duration">49:57</div><div class="ep-date">Mar 2, 2025</div></div>
+    <div class="audio-player"><span class="time current">0:00</span><div class="progress-bar"><div class="progress-fill"></div></div><span class="time total">49:57</span></div>
+  </div>
+
+  <div class="episode s1-ep" data-src="https://anchor.fm/s/1013365c4/podcast/play/98907035/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-1-23%2F395389287-44100-2-2f6c9ebe3dce8.mp3">
+    <button class="play-btn" aria-label="Play Why Listen To Podcast Material?"><svg class="icon-play" viewBox="0 0 24 24"><polygon points="5,3 19,12 5,21"/></svg><svg class="icon-pause" viewBox="0 0 24 24" style="display:none"><rect x="5" y="3" width="4" height="18"/><rect x="15" y="3" width="4" height="18"/></svg></button>
+    <div class="ep-info"><div class="ep-num">S1 · E2</div><div class="ep-title">Why Listen To Podcast Material?</div><div class="ep-desc">Cereal characters, parenting, AI in podcasting, and emotional vulnerability.</div></div>
+    <div class="ep-meta"><div class="ep-duration">1:00:16</div><div class="ep-date">Feb 23, 2025</div></div>
+    <div class="audio-player"><span class="time current">0:00</span><div class="progress-bar"><div class="progress-fill"></div></div><span class="time total">1:00:16</span></div>
+  </div>
+
+  <div class="episode s1-ep" data-src="https://anchor.fm/s/1013365c4/podcast/play/98560537/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-1-16%2F394977085-44100-2-69d9547114eee.mp3">
+    <button class="play-btn" aria-label="Play Introduction"><svg class="icon-play" viewBox="0 0 24 24"><polygon points="5,3 19,12 5,21"/></svg><svg class="icon-pause" viewBox="0 0 24 24" style="display:none"><rect x="5" y="3" width="4" height="18"/><rect x="15" y="3" width="4" height="18"/></svg></button>
+    <div class="ep-info"><div class="ep-num">S1 · E1</div><div class="ep-title">Introduction</div><div class="ep-desc">The one that started it all.</div></div>
+    <div class="ep-meta"><div class="ep-duration">47:19</div><div class="ep-date">Feb 16, 2025</div></div>
+    <div class="audio-player"><span class="time current">0:00</span><div class="progress-bar"><div class="progress-fill"></div></div><span class="time total">47:19</span></div>
+  </div>
+</section>
+
+<section class="listen" id="listen">
+  <h2>Listen Wherever You Pod</h2>
+  <p class="subtitle">Available on all major podcast platforms</p>
+  <div class="platforms">
+    <a href="https://open.spotify.com/show/64ySdMO3oOhUVsyc7LJHGH" class="platform-link">
+      <svg viewBox="0 0 24 24" fill="#1DB954"><path d="M12 0C5.4 0 0 5.4 0 12s5.4 12 12 12 12-5.4 12-12S18.66 0 12 0zm5.521 17.34c-.24.359-.66.48-1.021.24-2.82-1.74-6.36-2.101-10.561-1.141-.418.122-.779-.179-.899-.539-.12-.421.18-.78.54-.9 4.56-1.021 8.52-.6 11.64 1.32.42.18.479.659.301 1.02zm1.44-3.3c-.301.42-.841.6-1.262.3-3.239-1.98-8.159-2.58-11.939-1.38-.479.12-1.02-.12-1.14-.6-.12-.48.12-1.021.6-1.141C9.6 9.9 15 10.561 18.72 12.84c.361.181.54.78.241 1.2zm.12-3.36C15.24 8.4 8.82 8.16 5.16 9.301c-.6.179-1.2-.181-1.38-.721-.18-.601.18-1.2.72-1.381 4.26-1.26 11.28-1.02 15.721 1.621.539.3.719 1.02.419 1.56-.299.421-1.02.599-1.559.3z"/></svg>
+      Spotify
+    </a>
+    <a href="https://podcasts.apple.com/us/podcast/podcast-material/id1798140585" class="platform-link">
+      <svg viewBox="0 0 24 24" fill="#8e44ad"><path d="M18.9 10.2c-.1-2.1 1.7-3.1 1.8-3.2-1-1.4-2.5-1.6-3-1.7-1.3-.1-2.5.8-3.1.8-.7 0-1.7-.7-2.8-.7-1.4 0-2.8.8-3.5 2.1-1.5 2.6-.4 6.5 1.1 8.6.7 1 1.6 2.2 2.7 2.1 1.1 0 1.5-.7 2.8-.7 1.3 0 1.7.7 2.8.7 1.2 0 2-1 2.7-2.1.8-1.2 1.2-2.4 1.2-2.4 0 0-2.3-.9-2.3-3.5h-.4zm-2.2-6.4c.6-.7 1-1.7.9-2.8-.9 0-1.9.6-2.5 1.3-.6.6-1 1.6-.9 2.6.9.1 1.9-.5 2.5-1.1z"/></svg>
+      Apple Podcasts
+    </a>
+    <a href="https://overcast.fm/podcastmaterialpodcast" class="platform-link">
+      <svg viewBox="0 0 24 24" fill="#FC7E0F"><circle cx="12" cy="12" r="11" fill="none" stroke="#FC7E0F" stroke-width="2"/><circle cx="12" cy="12" r="3" fill="#FC7E0F"/><path d="M7 17.5a7 7 0 0 1 0-11M17 6.5a7 7 0 0 1 0 11" fill="none" stroke="#FC7E0F" stroke-width="1.5" stroke-linecap="round"/></svg>
+      Overcast
+    </a>
+    <a href="https://anchor.fm/s/1013365c4/podcast/rss" class="platform-link">
+      <svg viewBox="0 0 24 24" fill="#f90"><circle cx="6.2" cy="17.8" r="2.5"/><path d="M4 11.4c3.1 0 5.6 2.5 5.6 5.6h2.4C12 12.3 8.4 9 4 9v2.4zm0-5.2c5.4 0 9.8 4.4 9.8 9.8h2.4C16.2 9.6 10.8 4 4 4v2.2z" fill="#f90"/></svg>
+      RSS Feed
+    </a>
+  </div>
+</section>
+
+<section class="subscribe" id="subscribe">
+  <div class="subscribe-card">
+    <h2>Never Miss an Episode</h2>
+    <p>Subscribe to our newsletter for episode updates, behind-the-scenes, and bonus content.</p>
+    <a href="https://substack.com/@podcastmaterialpodcast" target="_blank" class="subscribe-btn">
+      <svg viewBox="0 0 24 24" fill="#FF6719" width="22" height="22"><path d="M22.539 8.242H1.46V5.406h21.08v2.836zM1.46 10.812V24L12 18.11 22.54 24V10.812H1.46zM22.54 0H1.46v2.836h21.08V0z"/></svg>
+      Subscribe on Substack
+    </a>
+  </div>
+</section>
+
+<footer>
+  <div class="socials">
+    <a href="https://www.tiktok.com/@podcast.material.podcast" target="_blank">
+      <svg viewBox="0 0 24 24" fill="#000"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-2.88 2.5 2.89 2.89 0 0 1-2.89-2.89 2.89 2.89 0 0 1 2.89-2.89c.28 0 .54.04.79.1v-3.5a6.37 6.37 0 0 0-.79-.05A6.34 6.34 0 0 0 3.15 15.2a6.34 6.34 0 0 0 6.34 6.34 6.34 6.34 0 0 0 6.34-6.34V8.71a8.21 8.21 0 0 0 4.76 1.52V6.69h-1z"/></svg>
+      TikTok
+    </a>
+    <a href="https://www.instagram.com/podcast_material_podcast/" target="_blank">
+      <svg viewBox="0 0 24 24" fill="url(#ig-grad)"><defs><linearGradient id="ig-grad" x1="0" y1="1" x2="1" y2="0"><stop offset="0%" stop-color="#feda75"/><stop offset="25%" stop-color="#fa7e1e"/><stop offset="50%" stop-color="#d62976"/><stop offset="75%" stop-color="#962fbf"/><stop offset="100%" stop-color="#4f5bd5"/></linearGradient></defs><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 1 0 0 12.324 6.162 6.162 0 0 0 0-12.324zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.406-11.845a1.44 1.44 0 1 0 0 2.881 1.44 1.44 0 0 0 0-2.881z"/></svg>
+      Instagram
+    </a>
+    <a href="https://www.youtube.com/@Podcast_Material_Podcast" target="_blank">
+      <svg viewBox="0 0 24 24" fill="#FF0000"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+      YouTube
+    </a>
+  </div>
+  <p>© 2026 Podcast Material Podcast. All rights reserved.</p>
+</footer>
+
+<script>
+(function() {
+  let audio = new Audio();
+  let currentEp = null;
+
+  function fmt(s) {
+    if (isNaN(s)) return '0:00';
+    const h = Math.floor(s / 3600);
+    const m = Math.floor((s % 3600) / 60);
+    const sec = Math.floor(s % 60);
+    if (h > 0) return h + ':' + String(m).padStart(2,'0') + ':' + String(sec).padStart(2,'0');
+    return m + ':' + String(sec).padStart(2,'0');
+  }
+
+  function resetEp(ep) {
+    if (!ep) return;
+    const btn = ep.querySelector('.play-btn');
+    btn.classList.remove('playing','loading');
+    btn.querySelector('.icon-play').style.display = '';
+    btn.querySelector('.icon-pause').style.display = 'none';
+    ep.querySelector('.audio-player').classList.remove('active');
+  }
+
+  document.querySelectorAll('.play-btn').forEach(btn => {
+    btn.addEventListener('click', function() {
+      const ep = this.closest('.episode');
+      const src = ep.dataset.src;
+
+      // If same episode, toggle
+      if (currentEp === ep) {
+        if (audio.paused) {
+          audio.play();
+          this.classList.add('playing');
+          this.querySelector('.icon-play').style.display = 'none';
+          this.querySelector('.icon-pause').style.display = '';
+        } else {
+          audio.pause();
+          this.classList.remove('playing');
+          this.querySelector('.icon-play').style.display = '';
+          this.querySelector('.icon-pause').style.display = 'none';
+        }
+        return;
+      }
+
+      // New episode
+      resetEp(currentEp);
+      currentEp = ep;
+      this.classList.add('loading');
+      audio.src = src;
+      audio.play().then(() => {
+        this.classList.remove('loading');
+        this.classList.add('playing');
+        this.querySelector('.icon-play').style.display = 'none';
+        this.querySelector('.icon-pause').style.display = '';
+        ep.querySelector('.audio-player').classList.add('active');
+      }).catch(() => {
+        this.classList.remove('loading');
+      });
+    });
+  });
+
+  audio.addEventListener('timeupdate', function() {
+    if (!currentEp) return;
+    const player = currentEp.querySelector('.audio-player');
+    const pct = (audio.currentTime / audio.duration) * 100;
+    player.querySelector('.progress-fill').style.width = pct + '%';
+    player.querySelector('.current').textContent = fmt(audio.currentTime);
+  });
+
+  audio.addEventListener('loadedmetadata', function() {
+    if (!currentEp) return;
+    currentEp.querySelector('.audio-player .total').textContent = fmt(audio.duration);
+  });
+
+  audio.addEventListener('ended', function() {
+    resetEp(currentEp);
+    currentEp = null;
+  });
+
+  // Seek on progress bar click
+  document.querySelectorAll('.progress-bar').forEach(bar => {
+    bar.addEventListener('click', function(e) {
+      if (!audio.duration) return;
+      const rect = this.getBoundingClientRect();
+      const pct = (e.clientX - rect.left) / rect.width;
+      audio.currentTime = pct * audio.duration;
+    });
+  });
+})();
+</script>
+</body>
+</html>
